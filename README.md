@@ -21,6 +21,9 @@
 2. Do not ask "I don't know how to start", but "I've developed X, from here, what should I do?"
 3. Ask for feedback on reviews
 4. Clear and great development DOCUMENTATION
+5. Deeply understanding over paradigms and fundamentals. 
+6. Great teamwork skills
+
 
 ## Current Market
 
@@ -32,3 +35,10 @@
 1. Companies want more results in shorter periods of time. How are entry-level tech jobs affected? What should we learn?
 2. What are the main cybersecurity failures?
 3. What do you think about the data market? What are its weakest points?
+
+
+## Workflow with copilot 
+
+1. Ask for planning tasks before implementing
+2. Take care: do not brake the project structure
+    
